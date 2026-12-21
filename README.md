@@ -16,6 +16,7 @@
 python -m pip install -r requirements.txt
 python run_all.py          # 清洗→数仓→指标→图表→SQL/RAG/路由评测→Agent→预测
 python -m pytest -q        # 13 项端到端测试
+python scripts/build_deliverables.py   # 生成Word报告与答辩PPT
 uvicorn src.api:app --port 8000        # 统一 /chat 接口
 streamlit run src/frontend.py          # 可选前端（需后端已启动）
 ```
@@ -40,7 +41,7 @@ data/evaluation/   RAG 与意图评测问题集
 data/cleaned|curated|quarantine/   运行后生成
 src/               pipeline / safe_query / rag / router / agent / forecast / api / frontend
 results/           指标、评测、图表、Agent 报告
-docs/              数据字典、实验报告、答辩提纲
+docs/              数据字典、实验报告(.md/.docx)、答辩提纲与答辩.pptx
 tests/             端到端测试
 ```
 

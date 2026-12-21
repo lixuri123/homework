@@ -1,0 +1,4 @@
+customer_id,region,city,segment,age_band,registration_date,is_active,quarantine_reason
+C000006,华南,深圳,企业客户,26-35,2022-05-20 00:00:00,1,C01: 主键 customer_id 重复，保留首次出现
+C000020,华南,深圳,银卡会员,36-45,2023-02-22 00:00:00,1,C01: 主键 customer_id 重复，保留首次出现
+C000038,华东,杭州,普通会员,46-60,2023-02-14 00:00:00,0,C01: 主键 customer_id 重复，保留首次出现

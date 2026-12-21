@@ -1,0 +1,3846 @@
+{
+  "items": [
+    {
+      "customer_id": "C000001",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000002",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000003",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000004",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000005",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000006",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000007",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000008",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000009",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000010",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000011",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000012",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000013",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000014",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000015",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000016",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000017",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000018",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000019",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000020",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000021",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000022",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000023",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000024",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000025",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000026",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000027",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000028",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000029",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000030",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000031",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000032",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000033",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000034",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000035",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000036",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000037",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000038",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000039",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000040",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000041",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000042",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000043",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000044",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000045",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000046",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000047",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000048",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000049",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000050",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000051",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000052",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000053",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000054",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000055",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000056",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000057",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000058",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000059",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000060",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000061",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000062",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000063",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000064",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000065",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000066",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000067",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000068",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000069",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000070",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000071",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000072",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000073",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000074",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000075",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000076",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000077",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000078",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000079",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000080",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000081",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000082",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000083",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000084",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000085",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000086",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000087",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000088",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000089",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000090",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000091",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000092",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000093",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000094",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000095",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000096",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000097",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000098",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000099",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000100",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000101",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000102",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000103",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000104",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000105",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000106",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000107",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000108",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000109",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000110",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000111",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000112",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000113",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000114",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000115",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000116",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000117",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000118",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000119",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000120",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000121",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000122",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000123",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000124",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000125",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000126",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000127",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000128",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000129",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000130",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000131",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000132",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000133",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000134",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000135",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000136",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000137",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000138",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000139",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000140",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000141",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000142",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000143",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000144",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000145",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000146",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000147",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000148",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000149",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000150",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000151",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000152",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000153",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000154",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000155",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000156",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000157",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000158",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000159",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000160",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000161",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000162",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000163",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000164",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000165",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000166",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000167",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000168",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000169",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000170",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000171",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000172",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000173",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000174",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000175",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000176",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000177",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000178",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000179",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000180",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000181",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000182",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000183",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000184",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000185",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000186",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000187",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000188",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000189",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000190",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000191",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000192",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000193",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000194",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000195",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000196",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000197",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000198",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000199",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000200",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000201",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000202",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000203",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000204",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000205",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000206",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000207",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000208",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000209",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000210",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000211",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000212",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000213",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000214",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000215",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000216",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000217",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000218",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000219",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000220",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000221",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000222",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000223",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000224",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000225",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000226",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000227",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000228",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000229",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000230",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000231",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000232",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000233",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000234",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000235",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000236",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000237",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000238",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000239",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000240",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000241",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000242",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000243",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000244",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000245",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000246",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000247",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000248",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000249",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000250",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000251",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000252",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000253",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000254",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000255",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000256",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000257",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000258",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000259",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000260",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000261",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000262",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000263",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000264",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000265",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000266",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000267",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000268",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000269",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000270",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000271",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000272",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000273",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000274",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000275",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000276",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000277",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000278",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000279",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000280",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000281",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000282",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000283",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000284",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000285",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000286",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000287",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000288",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000289",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000290",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000291",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000292",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000293",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000294",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000295",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000296",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000297",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000298",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000299",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000300",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000301",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000302",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000303",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000304",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000305",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000306",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000307",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000308",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000309",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000310",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000311",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000312",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000313",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000314",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000315",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000316",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000317",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000318",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000319",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000320",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000321",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000322",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000323",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000324",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000325",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000326",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000327",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000328",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000329",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000330",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000331",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000332",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000333",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000334",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000335",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000336",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000337",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000338",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000339",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000340",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000341",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000342",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000343",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000344",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000345",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000346",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000347",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000348",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000349",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000350",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000351",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000352",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000353",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000354",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000355",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000356",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000357",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000358",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000359",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000360",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000361",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000362",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000363",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000364",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000365",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000366",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000367",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000368",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000369",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000370",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000371",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000372",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000373",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000374",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000375",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000376",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000377",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000378",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000379",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000380",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000381",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000382",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000383",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000384",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000385",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000386",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000387",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000388",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000389",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000390",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000391",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000392",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000393",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 2.8,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000394",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000395",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000396",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000397",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000398",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000399",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-09 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000400",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000401",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000402",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-22 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000403",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000404",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000405",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000406",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000407",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000408",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000409",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000410",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-14 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000411",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000412",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000413",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000414",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000415",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000416",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000417",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000418",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000419",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000420",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-25 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000421",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000422",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000423",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000424",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000425",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-15 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000426",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-31 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000427",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000428",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000429",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-19 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000430",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000431",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000432",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000433",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000434",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000435",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000436",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000437",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000438",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-30 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000439",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.9,
+      "last_contact_date": "2025-12-07 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000440",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.7,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000441",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000442",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000443",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-02 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000444",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000445",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000446",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000447",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.5,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000448",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-05 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000449",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.0,
+      "last_contact_date": "2025-12-11 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000450",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.8,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000451",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000452",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000453",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-13 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000454",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-01 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000455",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000456",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000457",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.4,
+      "last_contact_date": "2025-12-04 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000458",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000459",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 3.2,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000460",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.5,
+      "last_contact_date": "2025-12-29 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000461",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 5.0,
+      "last_contact_date": "2025-12-16 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000462",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.0,
+      "last_contact_date": "2025-12-10 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000463",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.2,
+      "last_contact_date": "2025-12-18 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000464",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000465",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.9,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000466",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000467",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "邮件",
+      "satisfaction_score": 4.6,
+      "last_contact_date": "2025-12-06 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000468",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.1,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000469",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-12 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000470",
+      "loyalty_level": "金卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-17 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000471",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-26 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000472",
+      "loyalty_level": "企业客户",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000473",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.3,
+      "last_contact_date": "2025-12-28 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000474",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.1,
+      "last_contact_date": "2025-12-23 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000475",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 2.9,
+      "last_contact_date": "2025-12-27 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000476",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.4,
+      "last_contact_date": "2025-12-08 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000477",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 4.3,
+      "last_contact_date": "2025-12-20 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000478",
+      "loyalty_level": "银卡会员",
+      "preferred_channel": "企业微信",
+      "satisfaction_score": 3.6,
+      "last_contact_date": "2025-12-03 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000479",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 3.7,
+      "last_contact_date": "2025-12-24 00:00:00",
+      "api_version": "mock-crm/v1"
+    },
+    {
+      "customer_id": "C000480",
+      "loyalty_level": "普通会员",
+      "preferred_channel": "短信",
+      "satisfaction_score": 4.8,
+      "last_contact_date": "2025-12-21 00:00:00",
+      "api_version": "mock-crm/v1"
+    }
+  ],
+  "page": 1,
+  "limit": 500
+}

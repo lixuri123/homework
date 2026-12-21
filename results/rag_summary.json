@@ -1,0 +1,40 @@
+{
+  "baseline_tfidf": {
+    "documents": 12,
+    "queries": 16,
+    "top1_accuracy": 0.875,
+    "recall_at_3": 0.9375,
+    "mrr_at_3": 0.9062,
+    "boundary": "12篇自写教学文档、16条定向问题；仅评价本地检索"
+  },
+  "hybrid_title_boost": {
+    "documents": 12,
+    "queries": 16,
+    "top1_accuracy": 0.875,
+    "recall_at_3": 0.9375,
+    "mrr_at_3": 0.9062,
+    "boundary": "12篇自写教学文档、16条定向问题；仅评价本地检索"
+  },
+  "misretrieved_hybrid": [
+    {
+      "query_id": "RAG14",
+      "question": "耳机线坏了商家管修多长时间",
+      "relevant_doc_id": "D07",
+      "top3": "D06,D05,D11",
+      "rank": NaN,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "rr": 0.0
+    },
+    {
+      "query_id": "RAG15",
+      "question": "脏数据为什么不能直接扔掉",
+      "relevant_doc_id": "D09",
+      "top3": "D05,D09,D04",
+      "rank": 2.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "rr": 0.5
+    }
+  ]
+}

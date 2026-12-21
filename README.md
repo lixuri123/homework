@@ -7,7 +7,7 @@
 - **Agent**：Planner → 白名单工具 Executor → Reporter（`src/agent.py`），输出证据表、图表与结论边界。
 
 数据层做 Raw → Cleaned（异常隔离到 `data/quarantine/` 并标注原因）→ Curated 主题表 + SQLite 仓库；
-进阶项完成两项：**销售预测**（时间切分 + 朴素 Lag-1 基线对照）和 **Docker Compose + GitHub Actions CI**，
+进阶项完成两项：**销售预测**（时间切分 + 朴素 Lag-1 基线对照）和 **Docker Compose + CI 配置（docs/ci-workflow.yml，移入 .github/workflows/ 后启用）**，
 另附混合检索与纯 TF-IDF 的对照评测。
 
 ## 一键复现

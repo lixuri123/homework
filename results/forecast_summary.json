@@ -1,0 +1,40 @@
+{
+  "target": "品类月度net_revenue",
+  "train_period": [
+    "2024-10",
+    "2025-09"
+  ],
+  "test_period": [
+    "2025-10",
+    "2025-11",
+    "2025-12"
+  ],
+  "test_rows": 18,
+  "features": [
+    "lag1",
+    "lag2",
+    "lag3",
+    "rolling3",
+    "month_sin",
+    "month_cos",
+    "time_index",
+    "cat_个护健康",
+    "cat_办公文具",
+    "cat_家居用品",
+    "cat_数码配件",
+    "cat_运动户外",
+    "cat_食品饮料"
+  ],
+  "model": "标准化 + Ridge(alpha=0.8)，目标log1p",
+  "naive_lag1": {
+    "mae": 7031.44,
+    "rmse": 8272.72,
+    "mape": 0.2134
+  },
+  "ridge": {
+    "mae": 5824.25,
+    "rmse": 8227.34,
+    "mape": 0.1807
+  },
+  "boundary": "18个月合成数据小样本教学实验，不作生产预测承诺"
+}

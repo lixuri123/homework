@@ -1,0 +1,68 @@
+{
+  "raw_rows": {
+    "customers": 483,
+    "products": 60,
+    "orders": 4824,
+    "order_items": 7476,
+    "returns": 472,
+    "inventory_daily": 3240,
+    "customer_feedback": 720,
+    "marketing_campaigns": 24,
+    "crm_customers": 480
+  },
+  "cleaned_rows": {
+    "customers": 480,
+    "products": 60,
+    "orders": 4790,
+    "order_items": 7422,
+    "returns": 458,
+    "inventory_daily": 3240,
+    "customer_feedback": 720,
+    "marketing_campaigns": 24,
+    "crm_customers": 480
+  },
+  "rule_hit_rows_raw": 105,
+  "note": "按规则计数，同一记录可命中多条规则，不等于唯一异常记录数",
+  "kpis": {
+    "2025": {
+      "sales_revenue": 1935893.37,
+      "refund_amount": 97898.46,
+      "net_revenue": 1837994.91,
+      "gross_profit": 630554.61,
+      "gross_margin": 0.343067,
+      "completed_order_count": 3104,
+      "return_order_rate": 0.097938,
+      "aov": 623.68
+    },
+    "2025Q4": {
+      "sales_revenue": 615184.36,
+      "refund_amount": 30539.13,
+      "net_revenue": 584645.23,
+      "gross_profit": 202444.03,
+      "gross_margin": 0.346268,
+      "completed_order_count": 991,
+      "return_order_rate": 0.106963,
+      "aov": 620.77
+    },
+    "2025-12": {
+      "sales_revenue": 238642.25,
+      "refund_amount": 12250.49,
+      "net_revenue": 226391.76,
+      "gross_profit": 76827.27,
+      "gross_margin": 0.339355,
+      "completed_order_count": 414,
+      "return_order_rate": 0.103865,
+      "aov": 576.43
+    },
+    "top_category_by_2025_net_revenue": {
+      "category": "数码配件",
+      "net_revenue": 408942.5
+    },
+    "top_region_by_2025_net_revenue": {
+      "region": "华东",
+      "net_revenue": 489022.99
+    },
+    "december_stockout_risk_products": 42,
+    "boundary": "合成教学数据；趋势与相关关系不代表真实企业或因果结论"
+  }
+}

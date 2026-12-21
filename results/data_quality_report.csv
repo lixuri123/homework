@@ -1,0 +1,28 @@
+rule_id,table,description,hit_rows
+C01,customers,主键 customer_id 重复，保留首次出现,3
+C02,customers,区域不在六大区字典内,0
+P01,products,主键 product_id 重复，保留首次出现,0
+P02,products,成本或标价非正,0
+O02,orders,订单日期不可解析,1
+O03,orders,客户外键缺失或不存在,2
+O04,orders,区域不在六大区字典内,1
+O05,orders,订单状态不在字典内,0
+O01,orders,主键 order_id 重复，保留首次出现,24
+I02,order_items,数量非正,4
+I03,order_items,单价非正,2
+I04,order_items,"折扣率超出[0,0.30]",6
+I05,order_items,产品外键不存在,1
+I06,order_items,订单外键不存在（订单已被隔离）,5
+I01,order_items,主键 order_item_id 重复，保留首次出现,36
+O06,orders,无有效订单明细,6
+R02,returns,退货明细外键不存在,1
+R03,returns,退货日期早于订单日期或不可解析,1
+R04,returns,退款金额为负或数量非正,0
+R01,returns,主键 return_id 重复，保留首次出现,12
+V01,inventory_daily,"主键 ['snapshot_date', 'warehouse_id', 'product_id'] 重复，保留首次出现",0
+V02,inventory_daily,库存为负或产品不存在,0
+F01,customer_feedback,主键 feedback_id 重复，保留首次出现,0
+F02,customer_feedback,"评分超出[1,5]",0
+M01,marketing_campaigns,主键 campaign_id 重复，保留首次出现,0
+M01,crm_customers,主键 customer_id 重复，保留首次出现,0
+M02,crm_customers,CRM客户外键不存在,0

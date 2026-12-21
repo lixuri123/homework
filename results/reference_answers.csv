@@ -1,0 +1,37 @@
+query_id,question,template_id,sources,answer
+SQL01,2025年12月销售额是多少,monthly_kpi,fact_orders," sales_revenue  refund_amount  net_revenue  completed_orders    aov
+     238642.25       12250.49    226391.76               414 576.43"
+SQL02,2025年哪个区域净销售额最高,region_net,monthly_region_sales,"region  net_revenue  completed_orders
+    华东    489022.99               809
+    华南    309187.84               536
+    华北    296268.06               512
+    西南    276338.29               469
+    华中    237392.75               415
+    西北    229784.98               363"
+SQL03,2025年各品类净销售额排名,category_net,monthly_category_sales,"category  net_revenue  gross_margin
+    数码配件    408942.50        0.3225
+    个护健康    342377.85        0.3334
+    家居用品    331377.54        0.3761
+    办公文具    279231.88        0.3203
+    食品饮料    252832.52        0.4069
+    运动户外    223232.62        0.3026"
+SQL04,2025年退货原因有哪些各多少次,return_reasons,return_reason_summary,"reason  events  refund_amount
+ 与描述不符     103       37627.17
+  不想要了      90       29116.55
+  质量问题      77       24988.20
+ 尺寸不合适      45       12942.00
+  包装破损      32       10789.50
+    临期      32        5021.55
+ 口味不合适      28        5462.49
+    破损      26        8288.74
+    过敏      25       10309.34"
+SQL05,2025年客单价是多少,year_kpi,fact_orders," sales_revenue  net_revenue  gross_margin  completed_orders    aov  return_order_rate
+    1935893.37   1837994.91        0.3431              3104 623.68             0.0979"
+SQL06,2025年12月有多少产品低于安全库存,inventory_risk,inventory_risk," risk_products
+            42"
+SQL07,2025年各渠道销售额是多少,channel_sales,fact_orders,"channel  sales_revenue  net_revenue  orders
+   线上商城      952733.96    904494.13    1552
+     门店      608781.39    579408.30     932
+    小程序      374378.02    354092.48     620"
+SQL08,2025年11月完成订单数是多少,monthly_kpi,fact_orders," sales_revenue  refund_amount  net_revenue  completed_orders    aov
+     213977.77        9974.68    204003.09               322 664.53"

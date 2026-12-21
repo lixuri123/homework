@@ -1,0 +1,23 @@
+{
+  "queries": 28,
+  "accuracy": 1.0,
+  "errors": [],
+  "confusion": {
+    "agent": {
+      "agent": 9,
+      "rag": 0,
+      "sql": 0
+    },
+    "rag": {
+      "agent": 0,
+      "rag": 9,
+      "sql": 0
+    },
+    "sql": {
+      "agent": 0,
+      "rag": 0,
+      "sql": 10
+    }
+  },
+  "boundary": "28条人工设计问题上的规则基线，不代表开放域准确率"
+}

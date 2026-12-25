@@ -10,6 +10,23 @@
 进阶项完成两项：**销售预测**（时间切分 + 朴素 Lag-1 基线对照）和 **Docker Compose + CI 配置（docs/ci-workflow.yml，移入 .github/workflows/ 后启用）**，
 另附混合检索与纯 TF-IDF 的对照评测。
 
+## LLM 智能层
+
+配置大模型后，意图路由、Text-to-SQL、RAG 生成回答、Agent 工具规划由 LLM 完成
+（`src/llm.py`，OpenAI 兼容接口，DeepSeek/通义/OpenAI/本地 vLLM 均可）：
+
+```bash
+cp .env.example .env   # 填入 LLM_API_KEY
+docker compose up --build
+```
+
+安全约束：LLM 生成的 SQL 执行前校验（仅单条 SELECT、白名单表、强制 LIMIT、
+只读连接），不合规直接拒绝；RAG 只根据检索片段生成并标注来源，证据不足在
+调用 LLM 前就拒答；Agent 只能从白名单工具中规划，不执行生成代码。每次调用的
+token 用量与延迟记录在响应 evidence 中，相同问题走缓存。不配置 key 时自动
+降级为规则基线（模板 SQL + 检索原文 + 规则 Agent），接口不变，
+`evidence.llm` 标明实际走了哪条路径，`GET /health` 可查看 LLM 状态与用量。
+
 ## Docker 一键部署（推荐）
 
 ```bash

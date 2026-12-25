@@ -1,6 +1,9 @@
 services:
   backend:
     build: .
+    env_file:
+      - path: .env
+        required: false
     ports: ["8000:8000"]
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/docs')"]

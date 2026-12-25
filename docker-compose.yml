@@ -2,8 +2,17 @@ services:
   backend:
     build: .
     ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/docs')"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
   frontend:
     build: .
-    command: streamlit run src/frontend.py --server.port 8501
+    command: streamlit run src/frontend.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      BACKEND_URL: http://backend:8000
     ports: ["8501:8501"]
-    depends_on: [backend]
+    depends_on:
+      backend:
+        condition: service_healthy

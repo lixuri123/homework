@@ -1,5 +1,9 @@
 FROM python:3.12-slim
 WORKDIR /app
+# CJK font so matplotlib charts regenerated in the image keep their Chinese labels
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends fonts-noto-cjk \
+ && rm -rf /var/lib/apt/lists/*
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .

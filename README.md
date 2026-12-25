@@ -10,7 +10,21 @@
 进阶项完成两项：**销售预测**（时间切分 + 朴素 Lag-1 基线对照）和 **Docker Compose + CI 配置（docs/ci-workflow.yml，移入 .github/workflows/ 后启用）**，
 另附混合检索与纯 TF-IDF 的对照评测。
 
-## 一键复现
+## Docker 一键部署（推荐）
+
+```bash
+git clone https://github.com/lixuri123/homework.git
+cd homework
+docker compose up --build
+```
+
+- 前端界面：http://localhost:8501
+- 后端接口文档：http://localhost:8000/docs
+- 停止：`Ctrl+C` 后执行 `docker compose down`
+
+镜像构建时会自动跑完数据清洗、指标、评测与图表生成（`run_all.py`），无需手动准备数据。
+
+## 本地运行（不用 Docker）
 
 ```bash
 python -m pip install -r requirements.txt

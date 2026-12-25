@@ -39,6 +39,14 @@ class Cleaner:
         self.record(f"{prefix}01", table, f"主键 {pk} 重复，保留首次出现", dup)
         return df.drop_duplicates(pk, keep="first")
 
+    def warn(self, df, table, rule_id, desc, mask):
+        """Count rows matching a soft rule but keep them (new categories in
+        on-site data must not silently vanish from the metrics)."""
+        self.rules.append({"rule_id": rule_id, "table": table,
+                           "description": desc + "（保留，仅报告）",
+                           "hit_rows": int(mask.fillna(False).sum())})
+        return df
+
     def reject(self, df, table, rule_id, desc, mask):
         bad = df[mask.fillna(True)]
         self.record(rule_id, table, desc, bad)
@@ -53,13 +61,91 @@ class Cleaner:
         return report
 
 
+# Semantic layer: physical column names from different sources (MySQL / CRM /
+# Excel exports) mapped to the platform's canonical business fields. This is
+# difficulty #1 (schema alignment) implemented as an explicit alias table so
+# on-site data with renamed columns still loads; unknown required columns
+# fail loudly with the missing names instead of crashing deep in cleaning.
+COLUMN_ALIASES = {
+    "customers": {"cust_id": "customer_id", "客户编号": "customer_id",
+                  "area": "region", "区域": "region", "城市": "city"},
+    "products": {"prod_id": "product_id", "产品编号": "product_id",
+                 "品类": "category", "成本价": "unit_cost",
+                 "标价": "list_price", "售价": "list_price"},
+    "orders": {"oid": "order_id", "订单编号": "order_id",
+               "cust_id": "customer_id", "客户编号": "customer_id",
+               "order_amount": "amount", "total_spent": "amount",
+               "消费金额": "amount", "下单日期": "order_date",
+               "订单状态": "status", "区域": "region", "渠道": "channel"},
+    "order_items": {"item_id": "order_item_id", "明细编号": "order_item_id",
+                    "oid": "order_id", "订单编号": "order_id",
+                    "prod_id": "product_id", "产品编号": "product_id",
+                    "qty": "quantity", "数量": "quantity",
+                    "price": "unit_price", "单价": "unit_price",
+                    "discount": "discount_rate", "折扣率": "discount_rate"},
+    "returns": {"退货编号": "return_id", "退款金额": "refund_amount",
+                "退货日期": "return_date", "数量": "quantity"},
+    "inventory_daily": {"库存": "on_hand", "安全库存": "safety_stock"},
+    "customer_feedback": {"评分": "rating"},
+    "marketing_campaigns": {"预算": "budget"},
+    "crm_customers": {"cust_id": "customer_id", "客户编号": "customer_id",
+                      "total_spent": "amount", "消费金额": "amount"},
+}
+
+REQUIRED_COLUMNS = {
+    "customers": ["customer_id", "region"],
+    "products": ["product_id", "category", "unit_cost", "list_price"],
+    "orders": ["order_id", "customer_id", "order_date", "region", "status"],
+    "order_items": ["order_item_id", "order_id", "product_id", "quantity",
+                    "unit_price", "discount_rate"],
+    "returns": ["return_id", "order_item_id", "order_id", "return_date",
+                "quantity", "refund_amount"],
+    "inventory_daily": ["snapshot_date", "warehouse_id", "product_id",
+                        "on_hand"],
+    "customer_feedback": ["feedback_id", "rating"],
+    "marketing_campaigns": ["campaign_id"],
+    "crm_customers": ["customer_id"],
+}
+
+# Order status synonyms seen in other systems -> canonical status.
+STATUS_ALIASES = {"已完成": "completed", "完成": "completed", "done": "completed",
+                  "已取消": "cancelled", "取消": "cancelled",
+                  "canceled": "cancelled", "处理中": "processing",
+                  "pending": "processing"}
+
+
+def _align_schema(name, df):
+    aliases = COLUMN_ALIASES.get(name, {})
+    rename = {c: aliases[c] for c in df.columns
+              if c in aliases and aliases[c] not in df.columns}
+    df = df.rename(columns=rename)
+    missing = [c for c in REQUIRED_COLUMNS[name] if c not in df.columns]
+    if missing:
+        raise ValueError(
+            f"表 {name} 缺少必需字段 {missing}；现有字段 {list(df.columns)}。"
+            f"请在 src/pipeline.py 的 COLUMN_ALIASES 中补充字段映射。")
+    return df
+
+
 def load_raw():
     tables = {}
     for name in ["customers", "products", "orders", "order_items", "returns",
                  "inventory_daily", "customer_feedback", "marketing_campaigns"]:
-        tables[name] = pd.read_csv(RAW / f"{name}.csv")
-    crm = json.loads((RAW / "crm_customers.json").read_text(encoding="utf-8"))
-    tables["crm_customers"] = pd.DataFrame(crm["items"])
+        path = RAW / f"{name}.csv"
+        if not path.exists():
+            raise FileNotFoundError(
+                f"缺少原始数据文件 {path}；请把现场数据按同名文件放入 data/raw/")
+        tables[name] = _align_schema(name, pd.read_csv(path))
+    crm_path = RAW / "crm_customers.json"
+    if not crm_path.exists():
+        raise FileNotFoundError(f"缺少原始数据文件 {crm_path}")
+    crm = json.loads(crm_path.read_text(encoding="utf-8"))
+    items = crm["items"] if isinstance(crm, dict) else crm
+    tables["crm_customers"] = _align_schema("crm_customers",
+                                            pd.DataFrame(items))
+    if "status" in tables["orders"].columns:
+        tables["orders"]["status"] = tables["orders"]["status"].replace(
+            STATUS_ALIASES)
     return tables
 
 
@@ -68,8 +154,8 @@ def clean(t):
     raw_counts = {k: len(v) for k, v in t.items()}
 
     customers = c.dedup(t["customers"], "customers", "customer_id")
-    customers = c.reject(customers, "customers", "C02", "区域不在六大区字典内",
-                         ~customers.region.isin(REGIONS))
+    customers = c.warn(customers, "customers", "C02", "区域不在六大区字典内",
+                       ~customers.region.isin(REGIONS))
 
     products = c.dedup(t["products"], "products", "product_id")
     products = c.reject(products, "products", "P02", "成本或标价非正",
@@ -81,17 +167,19 @@ def clean(t):
                       orders.order_date_parsed.isna())
     orders = c.reject(orders, "orders", "O03", "客户外键缺失或不存在",
                       ~orders.customer_id.isin(customers.customer_id))
-    orders = c.reject(orders, "orders", "O04", "区域不在六大区字典内",
-                      ~orders.region.isin(REGIONS))
-    orders = c.reject(orders, "orders", "O05", "订单状态不在字典内",
-                      ~orders.status.isin(ORDER_STATUSES))
+    orders = c.warn(orders, "orders", "O04", "区域不在六大区字典内",
+                    ~orders.region.isin(REGIONS))
+    orders = c.warn(orders, "orders", "O05", "订单状态不在字典内（非completed不计入完成订单）",
+                    ~orders.status.isin(ORDER_STATUSES))
     orders = c.dedup(orders, "orders", "order_id")
 
     items = t["order_items"].copy()
     items = c.reject(items, "order_items", "I02", "数量非正", items.quantity <= 0)
     items = c.reject(items, "order_items", "I03", "单价非正", items.unit_price <= 0)
-    items = c.reject(items, "order_items", "I04", "折扣率超出[0,0.30]",
-                     (items.discount_rate < 0) | (items.discount_rate > 0.30))
+    items = c.reject(items, "order_items", "I04", "折扣率超出[0,1]",
+                     (items.discount_rate < 0) | (items.discount_rate > 1))
+    items = c.warn(items, "order_items", "I07", "折扣率超过0.30（大促销，保留）",
+                   items.discount_rate > 0.30)
     items = c.reject(items, "order_items", "I05", "产品外键不存在",
                      ~items.product_id.isin(products.product_id))
     items = c.reject(items, "order_items", "I06", "订单外键不存在（订单已被隔离）",
